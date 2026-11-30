@@ -50,9 +50,25 @@ For an up-to-date and verified list of my reviewing activities, please visit my 
 
 Below is a collection of certificates I've received for my reviewing activities. Each certificate recognizes my contribution to the peer review process for various academic journals and conferences in the fields of artificial intelligence, machine learning, and their applications in finance, engineering, medicine and healthcare.
 
-{% include certificate_gallery.html %}
-
-<!-- The gallery defaults to /assets/pdf/rev_cert; pass directory="..." to display another certificate collection. -->
+<div class="certificate-gallery">
+  <div class="row mt-3">
+    {% assign certificate_files = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/rev_cert/'" | sort: "name" %} {% for
+    certificate in certificate_files %}
+    <div class="col-sm-6 col-md-4 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">{{ certificate.basename | replace: '_', ' ' }}</h5>
+          <p class="card-text mt-2">
+            <a href="{{ site.baseurl }}{{ certificate.path }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm custom-btn-purple">
+              <i class="fas fa-file-pdf"></i> View Certificate
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
 
 ## Reviewer Training
 
@@ -61,7 +77,60 @@ Completed these Springer Nature Editorial Academy courses on November 30, 2026:
 - **Beginning Your Peer Reviewer Journey**
 - **Evaluating a Manuscript and Constructing Your Reviewer Report**
 
-{% include certificate_gallery.html directory="reviewer_training" %}
+<div class="certificate-gallery">
+  <div class="row mt-3">
+    {% assign certificate_files = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/reviewer_training/'" | sort: "name" %} {%
+    for certificate in certificate_files %}
+    <div class="col-sm-6 col-md-4 mb-3">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">{{ certificate.basename | replace: '_', ' ' }}</h5>
+          <p class="card-text mt-2">
+            <a href="{{ site.baseurl }}{{ certificate.path }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm custom-btn-purple">
+              <i class="fas fa-file-pdf"></i> View Certificate
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+  .certificate-gallery .card {
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-color: rgba(var(--global-divider-color), 0.3);
+    background-color: var(--global-card-bg-color);
+  }
+  .certificate-gallery .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+  .certificate-gallery .card-title {
+    color: var(--global-text-color);
+  }
+  .certificate-gallery .card-text {
+    color: var(--global-text-color-light);
+  }
+  .certificate-gallery .custom-btn-purple {
+    background-color: #b509ac;
+    border-color: #b509ac;
+    color: white;
+  }
+  .certificate-gallery .custom-btn-purple:hover {
+    background-color: #9c0893;
+    border-color: #9c0893;
+    color: white;
+  }
+  html[data-theme="dark"] .certificate-gallery .card {
+    border-color: var(--global-divider-color);
+  }
+</style>
 
 <!-- Legacy certificate links (kept for reference)
 - **<a href="/home/assets/pdf/ٍEAAI_Certificate_EAAI_Recognised.pdf" style="text-decoration: underline;">Engineering Applications of Artificial Intelligence</a>**
