@@ -11,6 +11,7 @@ _site
 assets/libs/
 assets/rendercv/rendercv_output/*.typ
 al-folio-upgrade-report.md
+indexnow_api_key.txt
 node_modules/
 output/playwright/
 test-results/
