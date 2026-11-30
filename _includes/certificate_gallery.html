@@ -1,8 +1,9 @@
 <!-- Certificate Gallery -->
 <div class="certificate-gallery">
   <div class="row mt-3">
-    {% assign certificate_files = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/rev_cert/'" | sort: "name" %} {% for
-    certificate in certificate_files %}
+    {% assign certificate_directory = include.directory | default: 'rev_cert' | prepend: '/assets/pdf/' | append: '/' %}
+    {% assign certificate_files = site.static_files | where_exp: "file", "file.path contains certificate_directory" | sort: "name" %}
+    {% for certificate in certificate_files %}
     <div class="col-sm-6 col-md-4 mb-3">
       <div class="card h-100">
         <div class="card-body">
