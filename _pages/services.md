@@ -2,7 +2,7 @@
 layout: page
 permalink: /services/
 title: services
-description: My Professional Activities (Last updated September 2025) #Professional activities such as teaching, reviewing, and other contributions.
+description: My Professional Activities (Last updated November 2026) #Professional activities such as teaching, reviewing, and other contributions.
 nav: true
 nav_order: 5
 ---
@@ -42,13 +42,23 @@ For an up-to-date and verified list of my reviewing activities, please visit my 
 
 - **[Workshop at International Conference on Learning Representations (ICLR)](https://neurips.cc/):** Reviewed works focused on Artificial Intelligence and Finance for the [ICLR 2025 Workshop Advances in Financial AI](https://sites.google.com/view/financialaiiclr25/home) workshop.
 
+### Editorial Service
+
+- **Springer Nature:** Invited to serve as a Reviewing Editor (November 2026).
+
 ## Review Certificates
 
 Below is a collection of certificates I've received for my reviewing activities. Each certificate recognizes my contribution to the peer review process for various academic journals and conferences in the fields of artificial intelligence, machine learning, and their applications in finance, engineering, medicine and healthcare.
 
 {% include certificate_gallery.html %}
 
-<!-- The certificate gallery above automatically loads all PDFs from the /assets/pdf/rev_cert directory -->
+<!-- The gallery defaults to /assets/pdf/rev_cert; pass directory="..." to display another certificate collection. -->
+
+## Reviewer Training
+
+Completed Springer Nature Editorial Academy's **Beginning Your Peer Reviewer Journey** course on November 30, 2026.
+
+{% include certificate_gallery.html directory="reviewer_training" %}
 
 <!-- Legacy certificate links (kept for reference)
 - **<a href="/home/assets/pdf/ٍEAAI_Certificate_EAAI_Recognised.pdf" style="text-decoration: underline;">Engineering Applications of Artificial Intelligence</a>**
