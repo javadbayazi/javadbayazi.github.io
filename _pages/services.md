@@ -56,7 +56,10 @@ Below is a collection of certificates I've received for my reviewing activities.
 
 ## Reviewer Training
 
-Completed Springer Nature Editorial Academy's **Beginning Your Peer Reviewer Journey** course on November 30, 2026.
+Completed these Springer Nature Editorial Academy courses on November 30, 2026:
+
+- **Beginning Your Peer Reviewer Journey**
+- **Evaluating a Manuscript and Constructing Your Reviewer Report**
 
 {% include certificate_gallery.html directory="reviewer_training" %}
 
