@@ -22,9 +22,4 @@
 @use "tabs";
 @use "teachings";
 @use "typograms";
-
-@media (min-width: 576px) {
-  .navbar-expand-sm .navbar-collapse {
-    visibility: visible;
-  }
-}
+@use "../_sass/navbar-compat";
