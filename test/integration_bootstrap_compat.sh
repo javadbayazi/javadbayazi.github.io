@@ -9,9 +9,17 @@ trap cleanup EXIT
 
 site_no_compat="${tmp_dir}/site-no-compat"
 site_with_compat="${tmp_dir}/site-with-compat"
+no_compat_override="${tmp_dir}/no-compat-override.yml"
 override_file="${tmp_dir}/compat-override.yml"
 
-bundle exec jekyll build -d "${site_no_compat}" >/dev/null
+cat >"${no_compat_override}" <<'YAML'
+al_folio:
+  compat:
+    bootstrap:
+      enabled: false
+YAML
+
+bundle exec jekyll build --config "_config.yml,${no_compat_override}" -d "${site_no_compat}" >/dev/null
 
 index_no_compat="${site_no_compat}/index.html"
 grep -q '/assets/css/tailwind.css' "${index_no_compat}"

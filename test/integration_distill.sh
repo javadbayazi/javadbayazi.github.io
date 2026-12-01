@@ -1,14 +1,35 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+distill_post="_posts/2021-01-01-distill.md"
+
+if [[ -e "${distill_post}" ]]; then
+  echo "distill integration fixture path already exists" >&2
+  exit 1
+fi
+
 tmp_dir="$(mktemp -d)"
 tmp_override="${tmp_dir}/distill-override.yml"
 tmp_site="${tmp_dir}/site"
 
 cleanup() {
+  rm -f "${distill_post}"
   rm -rf "${tmp_dir}"
 }
 trap cleanup EXIT
+
+cat >"${distill_post}" <<'POST'
+---
+layout: distill
+title: Distill integration
+date: 2021-01-01 00:00:00 +0000
+giscus_comments: true
+mermaid:
+  enabled: true
+tikzjax: true
+---
+Temporary fixture for the Distill integration test.
+POST
 
 cat >"${tmp_override}" <<'YAML'
 giscus:

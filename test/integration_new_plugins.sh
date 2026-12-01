@@ -7,11 +7,41 @@
 # feature silently disappears. Only asserting the rendered output catches that.
 set -euo pipefail
 
+rtl_post="_posts/2022-01-01-rtl-integration.md"
+marimo_post="_posts/2025-01-01-marimo-integration.md"
+
+if [[ -e "${rtl_post}" || -e "${marimo_post}" ]]; then
+  echo "new plugin integration fixture path already exists" >&2
+  exit 1
+fi
+
 tmp_dir="$(mktemp -d)"
+
 cleanup() {
+  rm -f "${rtl_post}" "${marimo_post}"
   rm -rf "${tmp_dir}"
 }
 trap cleanup EXIT
+
+cat >"${rtl_post}" <<'POST'
+---
+layout: post
+title: RTL integration
+date: 2022-01-01 00:00:00 +0000
+lang: fa
+---
+Temporary fixture for the RTL integration test.
+POST
+
+cat >"${marimo_post}" <<'POST'
+---
+layout: post
+title: Marimo integration
+date: 2025-01-01 00:00:00 +0000
+marimo: true
+---
+Temporary fixture for the Marimo integration test.
+POST
 
 build() {
   local name="$1"
@@ -30,7 +60,7 @@ fail() {
 
 default_site="$(build default)"
 
-rtl_page="${default_site}/blog/2022/rtl/index.html"
+rtl_page="${default_site}/blog/2022/rtl-integration/index.html"
 [ -f "${rtl_page}" ] || fail "RTL demo post was not built"
 
 # dir must sit on <html>, not on a wrapper: that is what the browser's bidi
@@ -49,7 +79,7 @@ grep -q 'assets/al_rtl/css/rtl.css' "${default_site}/index.html" && fail "home p
 
 # --- al_marimo --------------------------------------------------------------
 
-marimo_page="${default_site}/blog/2025/marimo/index.html"
+marimo_page="${default_site}/blog/2025/marimo-integration/index.html"
 [ -f "${marimo_page}" ] || fail "marimo demo post was not built"
 
 grep -q 'assets/al_marimo/js/marimo-snippets.js' "${marimo_page}" || fail "marimo post does not load the runtime"

@@ -1,14 +1,43 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+giscus_post="_posts/2022-01-01-giscus-comments.md"
+disqus_post="_posts/2015-01-01-disqus-comments.md"
+
+if [[ -e "${giscus_post}" || -e "${disqus_post}" ]]; then
+  echo "comments integration fixture path already exists" >&2
+  exit 1
+fi
+
 tmp_dir="$(mktemp -d)"
 tmp_override="${tmp_dir}/comments-test-override.yml"
 tmp_site="${tmp_dir}/site"
 
 cleanup() {
+  rm -f "${giscus_post}" "${disqus_post}"
   rm -rf "${tmp_dir}"
 }
 trap cleanup EXIT
+
+cat >"${giscus_post}" <<'POST'
+---
+layout: post
+title: Giscus comments integration
+date: 2022-01-01 00:00:00 +0000
+giscus_comments: true
+---
+Temporary fixture for the comments integration test.
+POST
+
+cat >"${disqus_post}" <<'POST'
+---
+layout: post
+title: Disqus comments integration
+date: 2015-01-01 00:00:00 +0000
+disqus_comments: true
+---
+Temporary fixture for the comments integration test.
+POST
 
 cat >"${tmp_override}" <<'YAML'
 giscus:
