@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /services/
-title: services
-description: My Professional Activities (Last updated November 2026) #Professional activities such as teaching, reviewing, and other contributions.
+title: Services
+description: Editorial and peer-review service by Mohammad-Javad Bayazi across AI, healthcare, engineering, and finance, plus research and community contributions.
 nav: true
 nav_order: 5
 ---

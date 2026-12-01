@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "Starting as AI Research Scientist at Hydro-Québec"
+title: "Hydro-Québec AI Role"
 date: 2025-05-01 09:00:00-0400
+description: At Hydro-Québec, Mohammad-Javad Bayazi researches time-series foundation models, energy-market strategies, and AI methods for renewable energy systems.
 inline: false
 related_posts: false
 tags: HydroQuébec, AI, ResearchScientist, TimeSeries, FinancialML, CRHQ, IREQ

@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /repositories/
-title: projects & apps
-description: GitHub repositories and Hugging Face Spaces with interactive ML demos.
+title: Projects & Apps
+description: Explore machine learning projects and interactive demos by Mohammad-Javad Bayazi, including forecasting tools and AI applications for energy systems.
 nav: true
 nav_order: 2
 ---

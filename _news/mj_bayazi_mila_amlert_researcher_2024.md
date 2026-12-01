@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "Started Internship as Applied Machine Learning Researcher at Mila"
+title: "Mila Research Internship"
 date: 2024-12-01 10:00:00-0400
+description: Mohammad-Javad Bayazi joined Mila to research LLM-based sequential recommendation, retrieval-augmented generation, and instruction fine-tuning.
 inline: false
 related_posts: true
 tags: Mila, LLM, RecommenderSystems, MachineLearning, RAG, FineTuning, Internship

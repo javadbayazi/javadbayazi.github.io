@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "Diving Deep into AI: My Experience at AAAI 2024"
+title: "AI at AAAI 2024"
 date: 2024-03-01 15:59:00-0400
+description: Mohammad-Javad Bayazi shares highlights from AAAI 2024, where he presented research on artificial neural networks, brain-signal analysis, and time series.
 inline: false
 related_posts: true
 tags: AAAI, ArtificialIntelligence, NeuralNetworks, BrainSignals, Research
@@ -13,6 +14,6 @@ Thrilled to have been at the AAAI Conference, where we dived deep into discussio
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/mj_Bayazi_at_AAAI2024.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/mj_Bayazi_at_AAAI2024.jpeg" class="img-fluid rounded z-depth-1" alt="Mohammad-Javad Bayazi at the AAAI 2024 conference" %}
     </div>
 </div>

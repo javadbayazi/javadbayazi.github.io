@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "AURA-EEG Paper Published in Scientific Reports"
+title: "AURA-EEG in Sci Rep"
 date: 2025-12-10 10:00:00-0400
+description: AURA-EEG research in Scientific Reports examines sex-related EEG patterns and their effect on machine-learning-based neurological diagnosis across datasets.
 inline: false
 related_posts: true
 tags: EEG, ScientificReports, NeuroDiagnostics, MachineLearning, Nature, BrainSignals
@@ -23,6 +24,6 @@ This study demonstrates that neural networks can detect biological sex from EEG 
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/publication_preview/eeg_aura.png" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/publication_preview/eeg_aura.png" class="img-fluid rounded z-depth-1" alt="Illustration accompanying the AURA-EEG study on sex-specific EEG patterns and machine-learning-based diagnostics" %}
     </div>
 </div>

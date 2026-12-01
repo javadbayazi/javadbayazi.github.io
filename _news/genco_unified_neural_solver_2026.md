@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "GENCO: A Unified Neural Solver for Steady-State Grid Analysis"
+title: "GENCO Grid Solver"
 date: 2026-08-10 12:00:00-0400
+description: GENCO unifies neural solvers for power flow, optimal power flow, and state estimation in an open development framework for steady-state grid analysis.
 inline: false
 related_posts: true
 tags: GENCO, PowerSystems, GridAnalysis, IBM, HydroQuebec

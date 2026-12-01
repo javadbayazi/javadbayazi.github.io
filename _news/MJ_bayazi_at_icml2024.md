@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "Presented our paper 'VFA' at ICML 2024 FM-Wild Workshop"
+title: "VFA at ICML 2024"
 date: 2024-07-26 15:59:00-0400
+description: At the ICML 2024 FM-Wild Workshop, Mohammad-Javad Bayazi presented Vision Frequency Analysis of Foundation Models and Humans.
 inline: false
 related_posts: true
 tags: ICML, ArtificialIntelligence, NeuralNetworks, VFA, Research

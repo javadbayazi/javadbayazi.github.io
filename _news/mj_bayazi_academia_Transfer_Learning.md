@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "New Paper: Pathological Detection in EEG with Transfer Learning"
+title: "EEG Transfer Learning"
 date: 2024-04-15 10:00:00-0400
+description: A peer-reviewed study applies cross-dataset transfer learning to pathological EEG detection, with open code, reproducible notebooks, and a Hugging Face demo.
 inline: false
 related_posts: true
 tags: Research, EEG, MachineLearning, BiomedicalEngineering, Neuroscience, ComputersInBiologyAndMedicine, PathologyClassifier, TransferLearning, Binder, HuggingfaceSpaces, OpenScience, Reproducibility

@@ -1,7 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
+description: Mohammad-Javad Darvishi-Bayazi is a machine learning researcher focused on foundation models, time-series forecasting, robust AI, and energy systems.
 # subtitle: <a href='https://mila.quebec/en/directory/mohammad-javad-darvishi-bayazi-darvishi-bayazi'>Mila</a>. Umontreal, Montreal, Canada.
 
 profile:

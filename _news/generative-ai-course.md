@@ -1,7 +1,9 @@
 ---
 layout: post
-title: Generative AI with Large Language Models
+title: Generative AI Course
+permalink: /news/generative-ai-course/
 date: 2024-06-07 16:11:00-0400
+description: Mohammad-Javad Bayazi completed DeepLearning.AI and AWS training on the generative AI lifecycle, from data preparation and model development to deployment.
 inline: false
 related_posts: true
 tags: GenerativeAI, DeepLearning, AIApplications
@@ -21,6 +23,6 @@ Kudos to DeepLearning.AI & Amazon Web Services (AWS) for such a learning experie
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="lazy" path="assets/img/MJ_Bayazi_DL_NLP_LLM.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="lazy" path="assets/img/MJ_Bayazi_DL_NLP_LLM.jpeg" class="img-fluid rounded z-depth-1" alt="Course completion image for Generative AI with Large Language Models" %}
     </div>
 </div>

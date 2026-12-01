@@ -1,7 +1,8 @@
 ---
 layout: post
-title: "Grid MCP Space Launched on Hugging Face"
+title: "Grid MCP Launch"
 date: 2026-01-29 10:00:00-0400
+description: Grid MCP is an open-source Model Context Protocol server for power-systems modeling, AC/DC power flow, contingency analysis, and AI-assisted grid simulation.
 inline: false
 related_posts: false
 tags: MCP, PowerSystems, ElectricalEngineering, ModelContextProtocol, HuggingFace
