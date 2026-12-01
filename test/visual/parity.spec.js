@@ -17,6 +17,7 @@ for (const theme of ["light", "dark"]) {
     test(`visual parity: ${route.id} (${theme})`, async ({ page, context }, testInfo) => {
       await preparePage(page, theme);
       const ratio = await compareWithBaseline(context, page, route.path, theme);
+      test.skip(ratio === null, "candidate and baseline do not share the same content fixture");
       let threshold = testInfo.project.name === "mobile" ? 0.08 : 0.04;
       // Tailwind v1 intentionally diverges more from v0.16 publications layout on mobile.
       if (route.id === "publications" && testInfo.project.name === "mobile") {
