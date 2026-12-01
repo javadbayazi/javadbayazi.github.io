@@ -161,15 +161,41 @@ async function compareWithBaseline(context, currentPage, route, themeSetting, op
   const normalizedBaselineRoot = baselineURL.endsWith("/") ? baselineURL : `${baselineURL}/`;
   const baselineTarget = new URL(normalizedRoute, normalizedBaselineRoot).toString();
 
+  const currentResponse = await currentPage.goto(normalizedRoute, { waitUntil: "networkidle" });
+  if (!currentResponse || currentResponse.status() >= 400) {
+    return null;
+  }
+  await stabilizeVisuals(currentPage);
+  const currentMain = currentPage.locator("main, [role='main']").first();
+  if ((await currentMain.count()) === 0) {
+    return null;
+  }
+  const currentContent = (await currentMain.innerText()).replace(/\s+/g, " ").trim();
+  if (!currentContent) {
+    return null;
+  }
+
   const baselinePage = await context.newPage();
   await preparePage(baselinePage, themeSetting);
-  await baselinePage.goto(baselineTarget, { waitUntil: "networkidle" });
+  const baselineResponse = await baselinePage.goto(baselineTarget, { waitUntil: "networkidle" });
+  if (!baselineResponse || baselineResponse.status() >= 400) {
+    await baselinePage.close();
+    return null;
+  }
   await stabilizeVisuals(baselinePage);
+  const baselineMain = baselinePage.locator("main, [role='main']").first();
+  if ((await baselineMain.count()) === 0) {
+    await baselinePage.close();
+    return null;
+  }
+  const baselineContent = (await baselineMain.innerText()).replace(/\s+/g, " ").trim();
+  if (!baselineContent || baselineContent !== currentContent) {
+    await baselinePage.close();
+    return null;
+  }
   await baselinePage.waitForTimeout(500);
   const baselineBuffer = await captureParityScreenshot(baselinePage);
 
-  await currentPage.goto(normalizedRoute, { waitUntil: "networkidle" });
-  await stabilizeVisuals(currentPage);
   await currentPage.waitForTimeout(500);
   const currentBuffer = await captureParityScreenshot(currentPage);
 

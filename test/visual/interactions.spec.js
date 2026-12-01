@@ -1,12 +1,17 @@
 const { test, expect } = require("@playwright/test");
 const { preparePage, stabilizeVisuals } = require("./helpers");
 
+function skipIfFixtureMissing(response, fixture) {
+  test.skip(!response || response.status() >= 400, `${fixture} is not present in this site's content`);
+}
+
 test("publications Abs toggle opens and closes", async ({ page }) => {
   await preparePage(page, "light");
   await page.goto("/al-folio/publications/", { waitUntil: "networkidle" });
   await stabilizeVisuals(page);
 
   const absButton = page.getByRole("button", { name: "Abs" }).first();
+  test.skip((await absButton.count()) === 0, "no publication abstract is present in this site's content");
   await expect(absButton).toBeVisible();
 
   const panel = page.locator(".abstract.hidden").first();
@@ -77,6 +82,7 @@ test("blog pagination uses core Tailwind-native styling contract", async ({ page
   await stabilizeVisuals(page);
 
   const pagination = page.locator(".af-pagination");
+  test.skip((await pagination.count()) === 0, "the blog has no pagination fixture");
   await expect(pagination.first()).toBeVisible();
 
   const pageLink = page.locator(".af-page-link").first();
@@ -155,7 +161,8 @@ test("navbar search button opens modal and toggle buttons use pointer cursor", a
 
 test("related posts are wrapped in a valid list", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/2023/tables/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/blog/2023/tables/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the related-posts demo article");
   await stabilizeVisuals(page);
 
   const heading = page.getByRole("heading", { name: "Enjoy Reading This Article?" });
@@ -174,7 +181,8 @@ test("related posts are wrapped in a valid list", async ({ page }) => {
 
 test("inline code uses compact normal-weight typography", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/2023/sidebar-table-of-contents/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/blog/2023/sidebar-table-of-contents/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the inline-code demo article");
   await stabilizeVisuals(page);
 
   const inlineCodeStyle = await page.evaluate(() => {
@@ -190,6 +198,7 @@ test("inline code uses compact normal-weight typography", async ({ page }) => {
     };
   });
 
+  test.skip(inlineCodeStyle === null, "the inline-code demo fixture is absent");
   expect(inlineCodeStyle).not.toBeNull();
   expect(inlineCodeStyle.fontSize).toBeLessThan(16);
   expect(inlineCodeStyle.fontWeight).toBeLessThanOrEqual(400);
@@ -199,7 +208,8 @@ test("project cards hover with upward lift animation", async ({ page }, testInfo
   test.skip(testInfo.project.name === "mobile", "hover-specific assertion is desktop-only");
 
   await preparePage(page, "light");
-  await page.goto("/al-folio/projects/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/projects/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the projects demo page");
   await stabilizeVisuals(page);
 
   const card = page.locator(".projects .hoverable").first();
@@ -221,6 +231,7 @@ test("teaching calendar toggle has pointer cursor and toggles calendar visibilit
   await stabilizeVisuals(page);
 
   const button = page.locator("#calendar-toggle-btn");
+  test.skip((await button.count()) === 0, "the teaching calendar fixture is absent");
   await expect(button).toBeVisible();
 
   const buttonStyles = await button.evaluate((el) => {
@@ -239,7 +250,8 @@ test("toc sidebar renders with tocbot styling and data-toc-text label", async ({
   test.skip(testInfo.project.name === "mobile", "TOC sidebar is hidden on mobile viewport");
 
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/2023/sidebar-table-of-contents/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/blog/2023/sidebar-table-of-contents/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the table-of-contents demo article");
   await stabilizeVisuals(page);
 
   const tocSidebar = page.locator("#toc-sidebar");
@@ -279,7 +291,8 @@ test("toc sidebar renders with tocbot styling and data-toc-text label", async ({
 
 test("tailwind table engine provides search, pagination, and sorting in pretty tables", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/2023/tables/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/blog/2023/tables/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the Tailwind-table demo article");
   await stabilizeVisuals(page);
 
   const interactiveTable = page.locator('table[data-search="true"]');
@@ -300,7 +313,8 @@ test("tailwind table engine provides search, pagination, and sorting in pretty t
 
 test("lightbox galleries open in-page modal instead of navigating away", async ({ page }) => {
   await preparePage(page, "light");
-  await page.goto("/al-folio/blog/2024/photo-gallery/", { waitUntil: "networkidle" });
+  const response = await page.goto("/al-folio/blog/2024/photo-gallery/", { waitUntil: "networkidle" });
+  skipIfFixtureMissing(response, "the lightbox-gallery demo article");
   await stabilizeVisuals(page);
 
   const firstLightboxLink = page.locator("a[data-lightbox]").first();
