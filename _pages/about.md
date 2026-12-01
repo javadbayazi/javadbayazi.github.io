@@ -7,7 +7,10 @@ description: Mohammad-Javad Darvishi-Bayazi is a machine learning researcher foc
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: profile-portrait.png
+  image_webp: profile-portrait-400.webp
+  image_width: 768
+  image_height: 768
   image_circular: false # crops the image to make it circular
   more_info: >
     <p></p>
