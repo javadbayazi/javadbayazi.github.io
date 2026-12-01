@@ -62,7 +62,9 @@ jobs:
       - name: Prepare baseline worktree (v0.16.3) 🧱
         run: |
           set -euo pipefail
-          git worktree add ../al-folio-baseline v0.16.3
+          # Fork checkouts may not contain release tags from the canonical repository.
+          git fetch https://github.com/alshedivat/al-folio.git refs/tags/v0.16.3:refs/tags/baseline-v0.16.3
+          git worktree add ../al-folio-baseline baseline-v0.16.3
           (cd ../al-folio-baseline && bundle install && npm ci)
 
           # This suite measures *rendering* parity, so the two sides have to be
