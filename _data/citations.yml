@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-02'
+  last_updated: '2026-12-09'
 papers:
   QL5PQQgAAAAJ:3fE2CSJIrl8C:
     citations: 38
@@ -26,11 +26,11 @@ papers:
     title: Effective connectivity measuring of ERP signals in recognition memory process by Generalized Partial Directed Coherence
     year: '2016'
   QL5PQQgAAAAJ:RYcK_YlVTxYC:
-    citations: 17
+    citations: 18
     title: GENCO-A Unified Neural Solver Embedded in a Development Framework for Steady-State Grid Analysis
     year: '2026'
   QL5PQQgAAAAJ:TQgYirikUcIC:
-    citations: 892
+    citations: 913
     title: 'Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting'
     year: '2024'
   QL5PQQgAAAAJ:W7OEmFMy1HYC:
