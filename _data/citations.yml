@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-09'
+  last_updated: '2026-12-11'
 papers:
   QL5PQQgAAAAJ:3fE2CSJIrl8C:
     citations: 38
@@ -30,7 +30,7 @@ papers:
     title: GENCO-A Unified Neural Solver Embedded in a Development Framework for Steady-State Grid Analysis
     year: '2026'
   QL5PQQgAAAAJ:TQgYirikUcIC:
-    citations: 913
+    citations: 914
     title: 'Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting'
     year: '2024'
   QL5PQQgAAAAJ:W7OEmFMy1HYC:
