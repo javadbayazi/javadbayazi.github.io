@@ -46,12 +46,15 @@
     {
       "company": "Hydro-Québec Research Institute",
       "position": "AI Research Scientist",
+      "startDate": "2025-05",
+      "endDate": "2026",
       "summary": "Developed AI solutions for the renewable energy sector, including foundation models and time-series forecasting."
     },
     {
       "company": "Mila - Quebec AI Institute",
       "position": "Graduate Research Assistant",
       "startDate": "2020-09-01",
+      "endDate": "2024",
       "summary": "Research on Machine Learning and AI, focusing on robustness and reliability of deep learning models.",
       "highlights": [
         "Designed and deployed large-scale foundation models for time series forecasting with zero-shot capabilities.",
