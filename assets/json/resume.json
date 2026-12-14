@@ -1,17 +1,15 @@
 {
   "basics": {
     "name": "Mohammad Javad Darvishi Bayazi",
-    "label": "Scientist",
+    "label": "Machine Learning Research Engineer II",
     "image": "",
     "email": "mjavad.bayazi@gmail.com",
     "url": "https://javadbayazi.github.io/",
-    "summary": "MJ is a research scientist at Hydro Quebec, he was a PhD student at Mila and the University of Montreal (UdeM)",
+    "summary": "Machine Learning Research Engineer II at RBC Borealis. Previously an AI Research Scientist at Hydro-Québec Research Institute and a PhD student at Mila and the Université de Montréal. Research focuses on trustworthy, responsible, and robust AI and foundation models, with applications in healthcare, finance, and time-series forecasting.",
     "location": {
-      "address": "6666 Rue Saint-Urbain",
-      "postalCode": "H2S 3H1",
       "city": "Montreal",
       "countryCode": "CA",
-      "region": "Qc"
+      "region": "Quebec"
     },
     "profiles": [
       {
@@ -38,10 +36,23 @@
   },
   "work": [
     {
+      "company": "RBC Borealis",
+      "position": "Machine Learning Research Engineer II",
+      "startDate": "2026-05",
+      "endDate": "Present"
+    },
+    {
+      "company": "Hydro-Québec Research Institute",
+      "position": "AI Research Scientist",
+      "startDate": "2025-05",
+      "endDate": "2026",
+      "summary": "Developed AI solutions for the renewable energy sector, including foundation models and time-series forecasting."
+    },
+    {
       "company": "Mila - Quebec AI Institute",
       "position": "Graduate Research Assistant",
       "startDate": "2020-09-01",
-      "endDate": "Present",
+      "endDate": "2024",
       "summary": "Research on Machine Learning and AI, focusing on robustness and reliability of deep learning models.",
       "highlights": [
         "Designed and deployed large-scale foundation models for time series forecasting with zero-shot capabilities.",
