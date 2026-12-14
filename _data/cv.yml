@@ -4,6 +4,10 @@ cv:
   email: mjavad.bayazi@gmail.com
   location: Montreal, QC, Canada
   image: ""
+  address:
+    city: Montreal
+    region: QC
+    countryCode: CA
   summary: >-
     Machine Learning Research Engineer II at RBC Borealis. Previously an AI
     Research Scientist at Hydro-Québec Research Institute and a PhD student at

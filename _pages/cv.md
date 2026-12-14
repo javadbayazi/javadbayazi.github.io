@@ -2,7 +2,7 @@
 layout: cv
 permalink: /cv/
 title: CV
-cv_format: jsonresume
+cv_format: rendercv
 nav: true
 nav_order: 3
 # cv_pdf: Mohammad_Bayazi_Resume.pdf
