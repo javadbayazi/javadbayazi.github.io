@@ -1,20 +1,9 @@
 cv:
   name: Mohammad Javad Darvishi Bayazi
-  label: Machine Learning Research Engineer II
+  headline: Machine Learning Research Engineer II
   email: mjavad.bayazi@gmail.com
+  website: https://javadbayazi.github.io/
   location: Montreal, QC, Canada
-  image: ""
-  address:
-    city: Montreal
-    region: QC
-    countryCode: CA
-  summary: >-
-    Machine Learning Research Engineer II at RBC Borealis. Previously an AI
-    Research Scientist at Hydro-Québec Research Institute and a PhD student at
-    Mila and the Université de Montréal. Research focuses on trustworthy,
-    responsible, and robust AI and foundation models, with applications in
-    healthcare, finance, and time-series forecasting.
-
   social_networks:
     - network: X
       username: javadbayazi
@@ -24,6 +13,12 @@ cv:
       username: javadbayazi
 
   sections:
+    Professional Summary:
+      - >-
+        Research focuses on trustworthy, responsible, and robust AI and
+        foundation models, with applications in healthcare, finance, and
+        time-series forecasting.
+
     Experience:
       - company: RBC Borealis
         position: Machine Learning Research Engineer II
@@ -32,13 +27,38 @@ cv:
 
       - company: Hydro-Québec Research Institute
         position: AI Research Scientist
+        start_date: "2025-05"
+        end_date: "2026"
         summary: Developed AI solutions for the renewable energy sector, including foundation models and time-series forecasting.
+
+      - company: Mila - Quebec AI Institute
+        position: Graduate Research Assistant
+        start_date: "2020-09"
+        end_date: "2024"
+        summary: Research on machine learning and AI, focusing on robustness and reliability of deep learning models.
+        highlights:
+          - Designed and deployed large-scale foundation models for time-series forecasting with zero-shot capabilities.
+          - Developed strategies and benchmarks to enhance robustness of deep learning models.
+          - Evaluated over 1,000 models for generalization capabilities and human-level behaviors.
+          - Published 7+ peer-reviewed articles in journals and conferences.
+
+      - company: Hummingbird - AI startup
+        position: Chief Executive Officer
+        start_date: "2022-07"
+        end_date: "2023-07"
+        summary: Led development of foundation models for time-series analysis.
+
+      - company: NBML - National Brain Mapping Laboratory
+        position: Data Scientist
+        start_date: "2017-06"
+        end_date: "2018-12"
+        summary: Analyzed signals and images using computational tools to facilitate clinical decision-making.
 
     Education:
       - institution: Université de Montréal and Mila
         location: Montreal, Canada
         area: Biomedical Engineering / Computer Science
-        studyType: Doctor of Philosophy
+        degree: PhD
         start_date: "2019-01"
         end_date: "2024-10"
         highlights:
@@ -46,20 +66,20 @@ cv:
 
       - institution: Shahed University
         area: Biomedical Engineering - Bioelectrics
-        studyType: Master of Science
+        degree: MSc
         start_date: "2014-01"
         end_date: "2018-12"
 
       - institution: Yazd University
         area: Electrical Engineering
-        studyType: Bachelor of Science
+        degree: BSc
         start_date: "2010-01"
         end_date: "2014-12"
 
     Skills:
-      - name: Machine Learning
-        keywords: Python, TensorFlow, PyTorch, Scikit-learn
-      - name: Programming
-        keywords: Python, C, Matlab, R, Bash
-      - name: Developer Tools
-        keywords: Git, PyTest, Docker, VS Code, Jupyter Notebook
+      - label: Machine Learning
+        details: Python, TensorFlow, PyTorch, Scikit-learn
+      - label: Programming
+        details: Python, C, MATLAB, R, Bash
+      - label: Developer Tools
+        details: Git, PyTest, Docker, VS Code, Jupyter Notebook
