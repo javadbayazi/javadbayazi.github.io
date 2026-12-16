@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-11'
+  last_updated: '2026-12-16'
 papers:
   QL5PQQgAAAAJ:3fE2CSJIrl8C:
     citations: 38
@@ -26,15 +26,15 @@ papers:
     title: Effective connectivity measuring of ERP signals in recognition memory process by Generalized Partial Directed Coherence
     year: '2016'
   QL5PQQgAAAAJ:RYcK_YlVTxYC:
-    citations: 18
-    title: GENCO-A Unified Neural Solver Embedded in a Development Framework for Steady-State Grid Analysis
+    citations: 19
+    title: GENCO-a unified neural solver embedded in a development framework for steady-state grid analysis
     year: '2026'
   QL5PQQgAAAAJ:TQgYirikUcIC:
-    citations: 914
+    citations: 930
     title: 'Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting'
     year: '2024'
   QL5PQQgAAAAJ:W7OEmFMy1HYC:
-    citations: 10
+    citations: 11
     title: Investigation of fatigue using different EMG features
     year: '2019'
   QL5PQQgAAAAJ:YsMSGLbcyi4C:
@@ -66,6 +66,6 @@ papers:
     title: 'Frequency-specific network effective connectivity: ERP analysis of recognition memory process by directed connectivity estimators'
     year: '2021'
   QL5PQQgAAAAJ:roLk4NBRz8UC:
-    citations: 84
+    citations: 87
     title: 'Woods: Benchmarks for out-of-distribution generalization in time series'
     year: '2022'
